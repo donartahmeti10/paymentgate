@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="126.129" height="17.529" viewBox="0 0 126.129 17.529">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_7" data-name="Rectangle 7" width="126.129" height="17.529" transform="translate(6 8)" fill="#9a9a9a"/>
+    </clipPath>
+  </defs>
+  <g id="_8b56c26a-d491-4789-b912-f9025b6e1037_ms-patreon-contained" data-name="8b56c26a-d491-4789-b912-f9025b6e1037_ms-patreon-contained" transform="translate(-6 -8)" clip-path="url(#clip-path)">
+    <path id="Path_44" data-name="Path 44" d="M6,8.391h6.977a5.9,5.9,0,0,1,6.074,6.025,5.9,5.9,0,0,1-6.074,6.025H9.858v4.621H6Zm9.169,6.025A2.715,2.715,0,0,0,12.5,11.535H9.858V17.3H12.5A2.714,2.714,0,0,0,15.169,14.417Z" transform="translate(0 0.037)" fill="#9a9a9a"/>
+    <path id="Path_45" data-name="Path 45" d="M32.38,25.062l-.643-2.024h-5.93l-.643,2.024H21.043L27,8.391h3.548l6.026,16.671Zm-3.6-11.909-2.048,6.861h4.048Z" transform="translate(1.437 0.037)" fill="#9a9a9a"/>
+    <path id="Path_46" data-name="Path 46" d="M41.458,11.725H37.7V8.391H49.1v3.334H45.318V25.062H41.46Z" transform="translate(3.028 0.037)" fill="#9a9a9a"/>
+    <path id="Path_47" data-name="Path 47" d="M53.586,8.391h7a5.9,5.9,0,0,1,6.073,6.025A5.839,5.839,0,0,1,63.35,19.8l3.335,5.266H62.207l-2.953-4.62h-1.81v4.62H53.586Zm9.169,6.025a2.715,2.715,0,0,0-2.667-2.882H57.444V17.3h2.645A2.714,2.714,0,0,0,62.755,14.417Z" transform="translate(4.547 0.037)" fill="#9a9a9a"/>
+    <path id="Path_48" data-name="Path 48" d="M75.355,11.488v3.786h6.311V18.3H75.355v3.667h6.311v3.1H71.5V8.391H81.668v3.1Z" transform="translate(6.258 0.037)" fill="#9a9a9a"/>
+    <path id="Path_49" data-name="Path 49" d="M86.5,16.764a8.824,8.824,0,0,1,17.648,0,8.824,8.824,0,0,1-17.648,0Zm13.718,0a5,5,0,0,0-4.882-5.287c-3.049,0-4.882,2.548-4.882,5.287s1.834,5.287,4.882,5.287A5,5,0,0,0,100.217,16.764Z" transform="translate(7.691)" fill="#9a9a9a"/>
+    <path id="Path_50" data-name="Path 50" d="M118.506,19.251V8.391h3.834V25.062h-4.025l-6-10.717V25.062h-3.857V8.391h4.024Z" transform="translate(9.789 0.037)" fill="#9a9a9a"/>
+  </g>
+</svg>

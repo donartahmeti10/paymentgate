@@ -1,0 +1,128 @@
+.shared-our-products{
+    margin: max(55px, 7.5%) 0;
+    padding:0 3.5%;
+    .react-tabs__tab-list{
+        margin: max(15px, 1.5vw) 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .react-tabs__tab{
+        width: fit-content;
+        max-width: 100%;
+        margin: max(5px, 0.35vw) max(10px, 2.5vw);
+        padding: max(7.5px, 0.5vw) max(2px, 0.2vw);
+        border-bottom: 2px solid transparent;
+        color: var(--dark-title);
+        text-transform: uppercase;
+        font-size: max(15px, 1vw);
+        cursor: pointer;
+    }
+    .react-tabs__tab--selected{
+        border-bottom: 2px solid var(--main-color);
+    }
+    .slider{
+        min-height: max(275px, 21vw);
+    }
+    .card{
+        margin: max(7.5px, 0.5vw) 0  max(15px, 1vw);
+        border:1px solid var(--dark-border);
+        width: 92.5%;
+        background: var(--dark-bg);
+        display: flex;
+        flex-direction: column;
+        border-radius: max(3px, 0.15vw);
+        &:hover{
+            background-repeat: no-repeat !important;
+            background-size: cover !important;
+            .category{ background: var(--main-color); }
+            p, h6, a{ color:#fff; }
+            .icon{
+                filter: brightness(0) invert(1);
+                -webkit-filter: brightness(0) invert(1);
+            }
+            a{ opacity: 1; }
+        }
+    }
+    .cls1 .card:hover{
+        background: linear-gradient(rgba(23, 23, 23, 0.6), rgba(23, 23, 23, 0.6)), url('../../../assets/shared/ourProducts/bg1.jpg');
+        background: -webkit-linear-gradient(rgba(23, 23, 23, 0.6), rgba(23, 23, 23, 0.6)), url('../../../assets/shared/ourProducts/bg1.jpg');
+    }
+    .cls2 .card:hover{
+        background: linear-gradient(rgba(23, 23, 23, 0.6), rgba(23, 23, 23, 0.6)), url('../../../assets/shared/ourProducts/bg2.jpg');
+        background: -webkit-linear-gradient(rgba(23, 23, 23, 0.6), rgba(23, 23, 23, 0.6)), url('../../../assets/shared/ourProducts/bg2.jpg');
+    }
+    .cls3 .card:hover{
+        background: linear-gradient(rgba(23, 23, 23, 0.6), rgba(23, 23, 23, 0.6)), url('../../../assets/shared/ourProducts/bg3.jpg');
+        background: -webkit-linear-gradient(rgba(23, 23, 23, 0.6), rgba(23, 23, 23, 0.6)), url('../../../assets/shared/ourProducts/bg3.jpg');
+    }
+    .cls4 .card:hover{
+        background: linear-gradient(rgba(23, 23, 23, 0.6), rgba(23, 23, 23, 0.6)), url('../../../assets/shared/ourProducts/bg4.jpg');
+        background: -webkit-linear-gradient(rgba(23, 23, 23, 0.6), rgba(23, 23, 23, 0.6)), url('../../../assets/shared/ourProducts/bg4.jpg');
+    }
+    .cls5 .card:hover{
+        background: linear-gradient(rgba(23, 23, 23, 0.6), rgba(23, 23, 23, 0.6)), url('../../../assets/shared/ourProducts/bg5.jpg');
+        background: -webkit-linear-gradient(rgba(23, 23, 23, 0.6), rgba(23, 23, 23, 0.6)), url('../../../assets/shared/ourProducts/bg5.jpg');
+    }
+    .category{
+        background: #323232;
+        color:#fff;
+        width: fit-content;
+        max-width: 75%;
+        margin:max(15px, 1.5vw) 0 max(10px, 0.75vw) auto;
+        font-size: max(12px, 0.775vw);
+        padding: max(10px, 0.7vw) max(10px, 1vw) max(10px, 0.7vw) max(15px, 1.5vw);
+        border-radius: 100vmax 0 0 100vmax;
+        text-transform: lowercase;
+        text-align: center;
+        transition: 0.1s ease-in-out;
+        -webkit-transition: 0.1s ease-in-out;
+    }
+    .info{
+        flex: 1;
+        padding:0 max(15px, 1.5vw) max(15px, 1.5vw);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .icon{
+        height: max(25px, 2vw);
+        transition: 0.15s ease-in-out;
+        -webkit-transition: 0.15s ease-in-out;
+    }
+    h6{
+        font-size: max(14px, 0.95vw);
+        text-transform: uppercase;
+        font-weight: 500;
+        margin: max(10px, 1vw) 0;
+        transition: 0.1s ease-in-out;
+        -webkit-transition: 0.1s ease-in-out;
+    }
+    .card a{
+        display: flex;
+        align-items: center;
+        font-size: max(14px, 0.9vw);
+        color: var(--dark-title);
+        opacity: 0;
+        transition: 0.1s ease-in-out;
+        -webkit-transition: 0.1s ease-in-out;
+        svg{
+            margin-left: max(5px, 0.35vw);
+        }
+    }
+    .card p{
+        margin-bottom: max(7.5px, 0.5vw);
+        transition: 0.1s ease-in-out;
+        -webkit-transition: 0.1s ease-in-out;
+    }
+}
+
+@media(max-width:1150px){
+    .shared-our-products{
+        padding:0 2.5%;
+        .card{
+            width: 95%;
+        }
+    }
+}

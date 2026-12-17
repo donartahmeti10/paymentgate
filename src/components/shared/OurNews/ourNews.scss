@@ -1,0 +1,88 @@
+.shared-our-news{
+    margin: max(50px, 5%) 0;
+    padding:0 5%;
+    .shared-title-component{
+        margin:0 max(30px, 2.2vw) max(30px, 3vw);
+        padding: 0 2%;
+    }
+    .card{
+        width: 92.5%;
+        border:1px solid var(--dark-border);
+        background: var(--dark-bg);
+        display: flex;
+        flex-direction: column;
+        margin-bottom: max(15px, 1.25vw);
+        overflow: hidden;
+    }
+    .img{ width: 100%; }
+    .info{
+        padding: max(15px, 1.5vw);
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    h5{
+        font-size: max(13px, 0.8vw);
+        font-weight: 400;
+    }
+    h5, h6, .card p, .name{
+        color:var(--darker-text);
+    }
+    h6{
+        font-size: max(15px, 1vw);
+        font-weight: 500;
+        margin: max(7.5px, .75vw) 0 max(10px, 1vw); 
+    }
+    .card p{ 
+        font-size: max(13px, 0.8vw);
+        margin-bottom: max(15px, 1.25vw);
+    }
+    .inline{
+        display: flex;
+        align-items: center;
+    }
+    .profile{
+        width: max(40px, 3vw);
+        border-radius: 50%;
+        margin-right: max(10px, 0.85vw);
+    }
+    .block{ flex: 1; }
+    .name{
+        font-size: max(12.5px, 0.8vw);
+        margin-bottom: max(7.5px, 0.5vw);
+    }
+    .inline1 span{
+        color:#757575;
+        font-size: max(12px, 0.775vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        svg{
+            font-size: max(13px, 0.8vw);
+            margin: 0 max(5px, 0.35vw) max(2px, 0.1vw);
+        }
+    }
+}
+
+@media(max-width:1150px){
+    .shared-our-news{
+        padding:0 3%;
+        .card{ width: 95%; }
+    }
+}
+
+@media(max-width:500px){
+    .shared-our-news{
+        padding:0 2%;
+        .shared-title-component{
+            margin:0 0 max(30px, 3vw);
+            padding: 0 4%;
+        }
+        .card{ width: 98%; }
+    }
+}
+
+body.dark-mode .shared-our-news .card .inline1 span{
+    color:#e5e5e5;
+}

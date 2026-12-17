@@ -1,0 +1,40 @@
+.shared-title-component{
+    h1{
+        position: relative;
+        padding-bottom: max(7.5px, 0.6vw);
+        width: 40%;
+        &::before{
+            content: '';
+            position: absolute;
+            left:0;
+            bottom:0;
+            width: 35%;
+            height: max(1.5px, 0.1vw);
+            background-color: var(--main-color);
+        }
+    }
+    p{
+        width: 40%;
+        color: var(--dark-text);
+    }
+}
+
+@media(max-width:1150px){
+    .shared-title-component{
+        h1, p{
+            width: 42.5%;
+        }
+    }
+}
+@media(max-width:900px){
+    .shared-title-component{
+        h1, p{
+            width: 100%;
+            text-align: center;
+        }
+        h1{
+            margin-bottom: 30px;
+            &::before{ left:32.5%; }
+        }
+    }
+}

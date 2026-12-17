@@ -1,0 +1,84 @@
+.home-page .paymentgate-billing{
+    margin: max(55px, 7.5%) 0;
+    padding:0 12.5% 0 0;
+    .images{
+        width: 60%;
+        position: relative;
+        padding:0 10% max(30px, 3vw) 0;
+    }
+    .img{
+        width: 100%;
+        content: url('../../../../assets/Home/img6.png');
+    }
+    .shared-main-item1{
+        width: 30%;
+    }
+}
+
+.home-page .paymentgate-billing .card{
+    position: absolute;
+    border:1px solid var(--dark-border);
+    background: var(--dark-bg);
+    border-radius: max(8.5px, 0.6vw);
+    padding: max(10px, 1.15vw);
+    right:0;
+    bottom:0;
+    width: 32.5%;
+    h6{
+        font-size: max(11px, 0.775vw);
+        font-weight: 500;
+        margin-bottom: max(12.5px, 1.15vw);
+    }
+    .item:not(:last-child){
+        margin-bottom: max(12.5px, 1.15vw);
+    }
+    span{
+        font-size: max(10px, 0.75vw);
+        color:var(--light-text);
+    }
+    .text{
+        margin-top: max(5px, 0.35vw);
+        display: flex;
+        align-items: flex-start;
+        font-size: max(11px, 0.775vw);
+        color:var(--darker-text);
+    }
+    .text svg{
+        color:#55D272;
+        font-size: max(12px, 0.8vw);
+        margin: max(1px, 0.1vw) max(2px, 0.1vw) 0 0;
+    }
+}
+
+@media(max-width:1150px){
+    .home-page .paymentgate-billing{
+        padding:0 7.5% 0 0;
+        .shared-main-item1{
+            width: 32.5%;
+        }
+        .card{
+            width: 225px;
+            max-width: 55%;
+        }
+    }
+}
+
+@media(max-width:900px){
+    .home-page .paymentgate-billing{
+        padding:0 5%;
+        flex-direction: column-reverse;
+        .shared-main-item1{
+            width: 100%;
+            text-align: center;
+            a, .line{
+                margin-inline: auto;
+            }
+        }
+        .images{
+            width: 450px;
+            max-width: 100%;
+            margin:30px auto 0;
+            padding:0 5% 55px 0;
+        }
+    }
+}

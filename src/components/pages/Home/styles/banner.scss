@@ -1,0 +1,48 @@
+.home-page{
+    overflow: hidden;
+}
+
+.home-page .banner{
+    padding: max(40px, 3.5%) 0 0 7.5%;
+    margin-bottom: max(50px, 5%);
+    .shared-main-item1{
+        width: 32.5%;
+        padding-top: max(20px, 2vw);
+    }
+    h1{
+        font-size: max(25px, 2.2vw);
+    }
+    h5{ color: var(--main-color); }
+    .img{
+        width: 62.5%;
+        content: url('../../../../assets/Home/banner.jpg');
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 35% 100%);
+        transition: 0.3s ease-in-out;
+        -webkit-transition: 0.3s ease-in-out;
+        &:hover{
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 20% 100%);
+        }
+    }
+}
+
+@media(max-width:900px){
+    .home-page .banner{
+        padding: 0 5%;
+        margin:125px 0 max(50px, 5%);
+        .shared-main-item1{
+            width: 100%;
+            text-align: center;
+            padding-top: 0;
+            .links{
+                justify-content: center;
+                a{ margin:10px; }
+            }
+        }
+        .img{
+            width: 375px;
+            max-width: 100%;
+            margin:30px auto 0;
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%) !important;
+        }
+    }    
+}

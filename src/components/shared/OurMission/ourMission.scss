@@ -1,0 +1,141 @@
+.shared-our-mission{
+    margin: max(55px, 7.5%) 0 max(50px, 5%);
+    .shared-title-component{
+        padding:0 7.5%;
+        margin-bottom: max(25px, 2.5vw);
+    }
+    .slider-container{
+        padding:0 3.5% max(50px, 5%);
+        background: linear-gradient(rgba(29, 28, 49, 0.5), rgba(29, 28, 49, 0.5)), url('../../../assets/shared/ourMission.jpg');
+        background: -webkit-linear-gradient(rgba(29, 28, 49, 0.5), rgba(29, 28, 49, 0.5)), url('../../../assets/shared/ourMission.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .rec-pagination{
+        justify-content: flex-start;
+        width: 100%;
+        padding:0 max(95px, 7.25vw);
+    }
+    .rec-arrow,
+    .rec-arrow-left,
+    .rec-arrow-right{
+        border: 1px solid #aaa !important;
+        width: max(30px, 3.5vw) !important;
+        height: max(30px, 3.5vw)!important;
+        min-width: max(30px, 3.5vw) !important;
+        min-height: max(30px, 3.5vw) !important;
+        max-width: max(30px, 3.5vw) !important;
+        max-height: max(30px, 3.5vw) !important;
+        font-size: max(15px, 2vw) !important;
+        color: #aaa !important;
+        &:hover{
+            color:#fff !important; 
+            background: var(--main-color) !important;
+            border: 1px solid var(--main-color) !important;
+        }
+    }
+    .card-container{
+        padding-left: max(50px, 4vw);
+        width: 100%;
+        position: relative;
+        margin-bottom: max(25px, 2vw);
+    }
+    .quote{
+        position: absolute;
+        top:max(25px, 2vw);
+        left:max(25px, 2vw);
+        width: max(50px, 4vw);
+        height: max(50px, 4vw);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--main-color);
+        color:#fff;
+        border-radius: 50%;
+        font-size: max(27.5px, 2.25vw);
+    }
+    .card{
+        background: #fff;
+        width: 37.5%;
+        padding:0 max(20px, 3.5vw) max(20px, 2vw);
+    }
+    h6{
+        color:var(--darker-text);
+        font-size: max(15px, 1.1vw);
+        line-height: 1.8;
+    }
+    .card p{
+        font-size: max(13px, 0.8vw);
+        color:#757575;
+        margin: max(12.5px, 1.25vw) 0 max(20px, 1.75vw);
+    }
+    .inline{
+        display: flex;
+        align-items: center;
+        margin-bottom: max(10px, 0.8vw);
+    }
+    .profile{
+        width: max(40px, 3vw);
+        margin-right: max(10px, 0.85vw);
+        border-radius: 50%;
+    }
+    .block{ flex: 1; }
+    .name{
+        font-size: max(13px, 0.8vw);
+        margin-bottom: max(7.5px, 0.5vw);
+        color:var(--darker-text);
+    }
+    .job{
+        font-size: max(13px, 0.8vw);
+        color:#757575;
+    }
+    .reviews{
+        display: flex;
+        align-items: center;
+        font-size: max(13px, 0.8vw);
+    }
+    .reviews svg{
+        font-size: max(16px, 0.95vw);
+        color: var(--main-color);
+    }
+}
+
+@media(max-width:1150px){
+    .shared-our-mission .card{
+        width: 350px;
+        max-width: 100%;
+    
+    }
+}
+@media(max-width:900px){
+    .shared-our-mission{
+        .shared-title-component{
+            padding:0 5%;
+        }
+        .slider-container{
+            padding:25px 3% 30px;
+        }
+        .slider{
+            width: 500px;
+            max-width: 100%;
+            margin: 0 auto;
+        }
+        .rec-pagination{
+            justify-content: center;
+            padding:0;
+        }
+        .card-container{
+            padding: 0;
+        }
+        .quote{ display: none; }
+        .card{
+            width: 100%;
+            padding: 17.5px;
+            border-radius: 5px;
+        }
+        h6{
+            font-size:13px;
+            line-height: 1.6;
+        }
+    }
+}

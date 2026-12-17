@@ -1,0 +1,73 @@
+.shared-reach-customers{
+    margin: max(50px, 5%) 0;
+    .shared-title-component{
+        padding:0 5%;
+    }
+    .video-container{
+        position: relative;
+        padding: max(100px, 12.5%) 5%;
+        background: linear-gradient(rgba(23,23,23,0.6), rgba(23,23,23,0.6)), url('../../../assets/shared/reachCustomers.jpg');
+        background: -webkit-linear-gradient(rgba(23,23,23,0.6), rgba(23,23,23,0.6)), url('../../../assets/shared/reachCustomers.jpg');
+        background-repeat: no-repeat;
+        background-size: cover;
+        margin: max(25px, 2vw) 0 0;
+    }
+    .play{
+        background-color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border:0;
+        color:var(--main-color);
+        margin: auto;
+        width: max(45px, 4.5vw);
+        height: max(45px, 4.5vw);
+        border-radius: 50%;
+        font-size: max(22.5px, 2.5vw);
+    }
+    .all-logos{
+        display: flex;
+        align-items: center;
+        padding: max(15px, 1.5vw) 1.5%;
+    }
+    .main-logo{
+        height: max(22.5px, 2vw);
+        content: url('../../../assets/shared/dark-logo.svg');
+        margin-right: max(15px, 1.25vw);
+    }
+    .other-logos{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex: 1;
+    }
+    .logo-container{
+        width: fit-content;
+    }
+    .logo{
+        height: max(22.5px, 1.75vw);
+    }
+}
+
+@media(max-width:900px){
+    .shared-reach-customers{
+        .all-logos{
+            flex-wrap: wrap;
+            padding:10px 3.5%;
+        }
+        .main-logo{
+            height: 30px;
+            margin:10px auto 25px;
+        }
+        .other-logos{
+            justify-content: center;
+            flex-wrap: wrap;
+            flex: unset;
+            width: 100%;
+        }
+        .logo{
+            height: 30px;
+            margin:7.5px;
+        }
+    }
+}

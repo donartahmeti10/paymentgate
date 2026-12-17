@@ -1,0 +1,384 @@
+.shared-footer{
+    background-color: #13121D;
+    color:#fff;
+    padding: max(40px, 4%) 7.5% max(15px, 1.5vw);
+}
+
+.shared-footer .main-item{
+    text-align: center;
+    h6{
+        font-size: max(17.5px, 1.5vw);
+        font-weight: 500;
+    }
+    p{
+        font-size: max(14px, 0.85vw);
+        margin: max(10px, 1vw) 0 max(20px, 1.75vw);
+    }
+    a{
+        margin:0 auto;
+        background: var(--main-color);
+        color:#fff;
+        &:hover{
+            animation: none;
+            -webkit-animation: none;
+        }
+    }
+}
+
+.shared-footer .buttons-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: max(30px, 3vw) 0;
+    .right{
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+    }
+    .left .logo{
+        height: max(25px, 2.25vw);
+        content: url('../../../assets/shared/all-white-logo.svg');
+    }
+    .left p{
+        font-size: max(13px, 0.8vw);
+        margin-top: max(10px, 1vw);
+    }
+    .item1{
+        margin:0 max(30px, 3vw);
+    }
+    .item p{
+        font-size: max(13px, 0.8vw);
+        margin: max(5px, 0.5vw);
+    }
+    .inline{
+        display: flex;
+        align-items: center;
+    }
+    .inline a{
+        background: #fff;
+        border-radius: max(5px, 0.3vw);
+        color:#252525;
+        margin: max(5px, 0.5vw);
+        width: max(32.5px, 2.5vw);
+        height: max(32.5px, 2.5vw);
+        font-size: max(16px, 1.1vw);
+        transition: .25s ease-in-out;
+        -webkit-transition: .25s ease-in-out;
+        &:hover{
+            border-radius: 50%;
+            color:var(--main-color);
+        }
+    }
+    .inline button{
+        background-color: #fff;
+        border:0;
+        color:#252525;
+        display: flex;
+        align-items: center;
+        margin: max(5px, 0.5vw);
+        padding: max(3px, 0.2vw) max(10px, 0.8vw);
+        border-radius: max(5px, 0.35vw);
+        text-align: left;
+        width: fit-content;
+        .block{
+            width: fit-content;
+        }
+        small{
+            font-size: max(9px, 0.65vw);
+        }
+        h5{
+            font-weight: 600;
+            font-size: max(11px, 0.775vw);
+        }
+    }
+    .icon{
+        height: max(20px, 1.35vw);
+        margin-right: max(7.5px, 0.55vw);
+    }
+    .icon1{
+        content: url('../../../assets/shared/google-play.svg');
+    }
+    .icon2{
+        content: url('../../../assets/shared/app-store.svg');
+    }
+}
+
+.shared-footer .all-footer-links{
+    display: flex;
+    justify-content: space-between;
+    margin: max(40px, 4vw) 0;
+    .footer-list{
+        width: fit-content;
+        max-width: 18.5%;
+    }
+    .footer-list h6{
+        font-size: max(14px, 1vw);
+        margin-bottom: max(12.5px, 1vw);
+        text-transform: uppercase;
+    }
+    .links{
+        display: flex;
+        flex-direction: column;
+        a{
+            color:#fff;
+            font-size: max(13px, 0.85vw);
+            margin:max(7.5px, 0.5vw) 0;
+            transition: 0.1s ease-in;
+            -webkit-transition: 0.1s ease-in;
+        }
+        a:hover{
+            color: var(--main-color);
+        }
+    }
+}
+
+.shared-footer .email-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .block{
+        width: fit-content;
+        max-width: 40%;
+    }
+    h6{
+        font-size: max(13px, 0.85vw);
+        font-weight: 500;
+    }
+    p{
+        font-size: max(12px, 0.8vw);
+        margin-top: max(10px, 1vw);
+    }
+    form{
+        width: 45%;
+        display: flex;
+        align-items: center;
+        border:1px solid #84829B;
+        border-radius: 100vmax;
+        padding: max(2.5px, 0.2vw);
+        span{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: max(17.5px, 1.1vw);
+            margin:0 max(4px, 0.25vw) 0 max(17.5px, 1.25vw);
+        }
+    }
+    input{
+        flex: 1;
+        height: max(37.5px, 2.5vw);
+        background: none;
+        color:#fff;
+        padding:0 max(3px, 0.25vw);
+        font-size: max(12px, 0.775vw);
+        border:0;
+        width: max(200px, 17.5vw);
+        &::placeholder{
+            color:#fff;
+        }
+    }
+    form button{
+        color:#fff;
+        background-color: var(--main-color);
+        border:0;
+        border-radius: 100vmax;
+        height: max(37.5px, 2.5vw);
+        padding:0 max(13px, 1.5vw);
+        font-size: max(13px, 0.85vw);
+    }
+    input:-webkit-autofill,
+    input:-webkit-autofill:hover,
+    input:-webkit-autofill:focus,
+    input:-webkit-autofill:active {
+        -webkit-box-shadow: 0 0 0px 1000px #13121D inset;
+        box-shadow: 0 0 0px 1000px #13121D inset;
+        -webkit-text-fill-color: #fff !important;
+    }
+}
+
+
+.shared-footer .last-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: max(15px, 1.25vw) 0 0;
+    margin-top: max(20px, 2vw);
+    border-top: 1px solid #84829B;
+    .p2{
+        font-size: max(12px, 0.825vw);
+    }
+    .links{
+        display: flex;
+        width: fit-content;
+        max-width: 100%;
+        justify-content: center;
+    }
+    .links a{
+        font-size: max(12px, 0.825vw);
+        color:#fff;
+        margin:max(5px, 0.5vw);
+        transition: 0.1s ease-in;
+        -webkit-transition: 0.1s ease-in;
+        &:hover{ 
+            color: var(--main-color); 
+        }
+    }
+    .right{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: fit-content;
+        max-width: 100%;
+    }
+    .phone{
+        display: flex;
+        align-items: center;
+        font-size: max(12px, 0.825vw);
+        margin-right: max(10px, 1vw);
+        svg{
+            font-size: max(14px, 0.9vw);
+            margin-right: max(5px, 0.35vw);
+        }
+    }
+}
+.shared-footer .last-row .settings-container{
+    position: relative;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: max(20px, 1.5vw);
+    margin:max(7.5px, 0.5vw);
+    .settings-icon{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color:#E2E2E2;
+    }
+    .settings-icon .icon1{
+        font-size: max(17.5px, 1.25vw);
+        margin-right: max(5px, 0.35vw);
+    }
+    .settings-icon .icon2{
+        font-size: max(13px, 0.9vw);
+    }
+}
+
+@media(max-width:1200px){
+    .shared-footer{
+        padding: 40px 3% 15px;
+    }
+}
+
+@media(max-width:1020px){
+    .shared-footer .buttons-container{
+        justify-content: center;
+        margin: max(30px, 3vw) 0;
+        .left{
+            width: 100%;
+            margin:10px auto;
+        }
+        .right{
+            flex-wrap: wrap;
+            width: 100%;
+        }
+        .left .logo{ margin:0 auto }
+        .left p{
+            margin-top: 10px auto 0;
+            text-align: center;
+        }
+        .item{ margin: 15px !important; }
+        .item p{
+            font-size: 14px;
+            text-align: center;
+        }
+        .inline{ justify-content: center; }
+        .inline a{
+            width: 35px;
+            height: 35px;
+            font-size: 17.5px;
+        }
+        .inline button small{
+            font-size: 10px;
+        }
+        .inline button h5{
+            font-size: 13px;
+         }
+        .icon{ height: 22.5px; }
+    }
+
+    .shared-footer .all-footer-links{
+        flex-wrap: wrap;
+        margin: 30px 0;
+        justify-content: center;
+        .footer-list{
+            max-width: 46%;
+            width: 200px;
+            text-align: center;
+            margin:20px 2%;
+        }
+        .footer-list h6{
+            font-size: 15px;
+        }
+        .links a{
+            font-size: 13.5px;
+            line-height: 1.5;
+        }
+    }
+
+    .shared-footer .email-container{
+        justify-content: center;
+        flex-wrap: wrap;
+        .block{
+            width: 100%;
+            max-width: 100%;
+            text-align: center;
+        }
+        h6, p{
+            font-size: 14px;
+        }
+        form{
+            width: 450px;
+            max-width: 100%;
+            margin:20px auto 35px;
+        }
+    }
+
+    .shared-footer .last-row{
+        justify-content: center;
+        .p2{
+            font-size: 13px;
+            text-align: center;
+            width: 100%;
+            margin:15px 0 10px;
+        }
+        .links{
+            flex-wrap: wrap;
+            width: 100%;
+            max-width: 100%;
+        }
+        .links a{
+            font-size: 13px;
+            margin:10px;
+        }
+        .right{ flex-wrap: wrap; }
+        .phone{
+            font-size: 14px;
+            svg{ font-size: 16px; }
+        }
+        .phone, .settings-container, .select-language{
+            margin:15px;
+        }
+    }
+    .shared-footer .last-row .settings-container{
+        .settings-icon .icon1{
+            font-size: 25px;
+            margin-right: 5px;
+        }
+        .settings-icon .icon2{
+            font-size: 17.5px;
+        }
+    }
+}
+

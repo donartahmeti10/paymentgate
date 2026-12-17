@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="27.468" height="25.398" viewBox="0 0 27.468 25.398">
+  <g id="contact" transform="translate(-2.233 -3.542)">
+    <path id="Path_23250" data-name="Path 23250" d="M8.237,24.974A4.987,4.987,0,0,1,3.35,18.99,5.107,5.107,0,0,1,8.417,15H9.983v9.974Zm15.46,0a4.987,4.987,0,0,0,4.887-5.985A5.107,5.107,0,0,0,23.518,15H21.952v9.974Z" transform="translate(0 -0.027)" fill="none" stroke="#c9c9c9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <path id="Path_23251" data-name="Path 23251" d="M7,14.973V13.8a9.087,9.087,0,0,1,6.892-8.977,8.977,8.977,0,0,1,11.061,8.767v1.386M9.992,24.947h0a2.992,2.992,0,0,0,2.992,2.992" transform="translate(-0.01 0)" fill="none" stroke="#c9c9c9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+    <circle id="Ellipse_96" data-name="Ellipse 96" cx="0.997" cy="0.997" r="0.997" transform="translate(14.97 26.942)" fill="#c9c9c9"/>
+    <line id="Line_19" data-name="Line 19" y2="8.977" transform="translate(7.489 15.472)" fill="none" stroke="#c9c9c9" stroke-linecap="round" stroke-linejoin="round" stroke-width="1"/>
+    <rect id="Rectangle_21166" data-name="Rectangle 21166" width="1.995" height="9.974" transform="translate(21.952 14.973)" fill="#c9c9c9"/>
+  </g>
+</svg>

@@ -1,0 +1,154 @@
+.home-page .paymentgate-revenue{
+    margin: max(55px, 7.5%) 0;
+    padding:0 0 0 12.5%;
+    .images{
+        width: 60%;
+        position: relative;
+        padding:0 0 max(50px, 5vw) 10%;
+    }
+    .img{
+        width: 100%;
+        content: url('../../../../assets/Home/img6.png');
+    }
+    .shared-main-item1{
+        width: 30%;
+    }
+    .card{
+        position: absolute;
+        border:1px solid var(--dark-border);
+        background: var(--dark-bg);
+        border-radius: max(8.5px, 0.6vw);
+        padding: max(10px, 1.15vw);
+    }
+}
+.home-page .paymentgate-revenue .card1{
+    z-index: 2;
+    width: 32.5%;
+    left:0;
+    bottom: max(40px, 4vw);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .chart{
+        width: 62.5%;
+        content: url('../../../../assets/Home/chart.png');
+    }
+    .info{ flex: 1; }
+    h5{
+        font-size: max(11px, 0.775vw);
+        color:var(--darker-text);
+        font-weight: 400;
+    }
+    h6{
+        font-size: max(15px, 1.25vw);
+        color:var(--darker-text);
+        font-weight: 500;
+        margin: max(5px, 0.35vw) 0 max(7.5px, 0.55vw);
+    }
+    .item{
+        margin: max(5px, 0.35vw) 0;
+        display: flex;
+        align-items: center;
+    }
+    .circle{
+        width: max(5px, 0.35vw);
+        height: max(5px, 0.35vw);
+        border-radius: 50%;
+        margin-right: max(3px, 0.2vw);
+    }
+    .circle1{ background: #34A7FF; }
+    .circle2{ background: #FF3300; }
+    .circle3{ background: #171717; }
+    .circle4{ background: #9A9A9A; }
+    .line{
+        border-radius: 100vmax;
+        background: #E8E8E8;
+        height: max(4px, 0.3vw);
+    }
+    .line-container{ flex: 1; }
+    .line1{ width: 55%; }
+    .line2{ width: 75%; }
+    .line3{ width: 100%; }
+    .line4{ width: 55%; }
+}
+.home-page .paymentgate-revenue .card2{
+    z-index: 3;
+    left: 17.5%;
+    bottom:0;
+    width: 27.5%;
+    .inline{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: max(10px, 1vw);
+    }
+    h5{
+        font-size: max(12px, 0.775vw);
+        color: var(--light-text);
+        font-weight: 400;
+    }
+    .inline span{
+        color:#258B3D;
+        background: rgba(118, 249, 144, 0.28);
+        display: flex;
+        align-items: center;
+        font-size: max(12px, 0.775vw);
+        padding: max(5px, 0.35vw);
+        border-radius: max(3px, 0.2vw);
+        svg{
+            font-size: max(14px, 0.85vw);
+            margin-left: max(5px, 0.35vw);
+        }
+    }
+    select{
+        border:1px solid var(--dark-border);
+        width: 100%;
+        background: var(--dark-bg);
+        padding: max(5px, 0.35vw);
+        font-size: max(12px, 0.775vw);
+        color:var(--dark-text);
+        border-radius: max(3px, 0.2vw);
+    }
+}
+
+@media(max-width:1150px){
+    .home-page .paymentgate-revenue{
+        padding:0 0 0 7.5%;
+        .shared-main-item1{
+            width: 32.5%;
+        }
+    }
+}
+
+@media(max-width:900px){
+    .home-page .paymentgate-revenue{
+        padding:0 5%;
+        .images{
+            width: 375px;
+            max-width: 100%;
+            padding:0 0 55px 7.5%;
+            margin:30px auto 0;
+        }
+        .shared-main-item1{
+            width: 100%;
+            text-align: center;
+            a, .line{ margin-inline: auto; }
+        }
+    }
+    .home-page .paymentgate-revenue .card1{
+        width: 47.5%;
+        h6{
+            font-size:13px;
+        }
+    }
+    .home-page .paymentgate-revenue .card2{
+        left: 37.5%;
+        width: 47.5%;
+        h5{font-size: 11px;}
+    }
+}
+
+body.dark-mode .home-page .paymentgate-revenue select{
+    border:1px solid #282538;
+    background: #282538;
+}

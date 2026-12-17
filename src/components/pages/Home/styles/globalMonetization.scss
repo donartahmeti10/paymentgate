@@ -1,0 +1,72 @@
+.global-monetization-platform{
+    margin: max(55px, 7.5%) 0;
+    padding:0 7.5%;
+    .items{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin: max(25px, 2.5vw) 0 max(15px, 1.5vw);
+    }
+    .item{
+        width: 27.5%;
+        padding-bottom: max(10px, 1vw);
+        position: relative;
+        margin: max(15px, 1.25vw) 0;
+        &::before{
+            content: '';
+            position: absolute;
+            left:0;
+            bottom:0;
+            width: 0;
+            height: max(1.5px, 0.1vw);
+            background-color: var(--main-color);
+            transition: 0.35s ease-in-out;
+            -webkit-transition: 0.35s ease-in-out;
+        }
+        &:hover::before{
+            width: 100%;
+        }
+        &:hover .icon{ color:var(--main-color); }
+    }
+    .icon{
+        display: flex;
+        align-items: center;
+        font-size: max(22.5px, 2vw);
+        color:#C9C9C9;
+    }
+    h6{
+        font-size: max(15px, 1vw);
+        color:var(--darker-text);
+        margin: max(15px, 1.25vw) 0 max(10px, 1vw);
+        font-weight: 500;
+    }
+    .item p{
+        font-size: max(13px, 0.8vw);
+        color:var(--darker-text);
+    }
+}
+
+@media(max-width:1150px){
+    .global-monetization-platform{
+        padding:0 5%;
+        .item{
+            width: 29%;
+        }
+    }
+}
+
+@media(max-width:900px){
+    .global-monetization-platform{
+        .items, .icon{ justify-content: center; }
+        .item{
+            width: 300px;
+            max-width: 96%;
+            margin:15px 2%;
+            text-align: center;
+            &::before{ display: none;}
+        }
+        .item p{
+            font-size: 14px;
+        }
+    }
+}

@@ -1,0 +1,37 @@
+.shared-footer .mode-switcher-container{
+    background: none;
+    display: flex;
+    border-radius: max(20px, 1vw);
+    margin:max(7.5px, 0.5vw);
+    border:1px solid #ddd;
+    .icon{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: max(25px, 1.5vw);
+        height: max(25px, 1.5vw);
+        border-radius: 50%;
+        color:var(--main-color);
+        cursor: pointer;
+        font-size: max(13px, 0.7vw);
+    }
+    .icon1{
+        margin-right: max(2px, 0.15vw);
+        background: var(--main-color);
+        color:#fff;
+    }
+    .icon2{
+        background: none;
+    }
+}
+
+body.dark-mode .shared-footer .mode-switcher-container{
+    .icon1{
+        background: none;
+        color:var(--main-color);
+    }
+    .icon2{
+        background: var(--main-color);
+        color:#fff;
+    }
+}

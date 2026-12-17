@@ -1,0 +1,45 @@
+.shared-why-paymentgate{
+    margin: max(50px, 5%) 0;
+    padding:0 7.5%;
+    .items{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin-top: max(20px, 3vw);
+    }
+    .item{ 
+        width: 16%; 
+        &:hover h6{
+            color:var(--main-color);
+            animation: hvr-icon-down 0.75s linear;
+            -webkit-animation: hvr-icon-down 0.75s linear;
+        }
+    }
+    h6{
+        font-size: max(25px, 1.9vw);
+        font-weight: 500;
+        margin-bottom: max(7.5px, 0.55vw);
+    }
+    .item p{ color: var(--darker-text); }
+}
+
+@media(max-width:1150px){
+    .shared-why-paymentgate{
+        padding:0 5%;
+        .item{
+            width: 17.5%;
+        }
+    }
+}
+
+@media(max-width:900px){
+    .shared-why-paymentgate .items{
+        justify-content: center;
+    }
+    .shared-why-paymentgate .item{
+        width: 175px;
+        text-align: center;
+        max-width: 47%;
+        margin:20px 1.5%;
+    }
+}

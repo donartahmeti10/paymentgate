@@ -1,0 +1,95 @@
+.navbar .select-language {
+    color: #444;
+    cursor: pointer;
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: space-between;
+    font-size: max(11.5px, 0.75vw);
+    padding: max(7px, 0.5vw) 0;
+    width: max(120px, 7.5vw);
+    margin-left: max(5px, 0.3vw);
+    svg{
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+    }
+}
+.navbar .select-language .arrow {
+    margin-left: max(5px, 0.4vw);
+    font-size: max(12px, 1vw);
+}
+.navbar .select-language .single-language {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: max(4px, 0.25vw) max(5px, 0.4vw);
+    margin: max(1px, 0.1vw) 0;
+    width: 100%;
+}
+.navbar .select-language .single-language .flag {
+    width: max(17.5px, 1.35vw);
+    img{
+        width: 100%;
+        margin-right: max(5px, 0.4vw) !important;
+    }
+}
+.navbar .select-language .single-language .text {
+    color: #fff;
+    flex: 1;
+}
+.navbar .select-language .single-language:hover {
+    background: rgba(255,255,255, 0.1);
+}
+.navbar .select-language .single-language.selected {
+    background: rgba(255,255,255, 0.1);
+}
+.navbar .select-language .dropdown {
+    position: absolute;
+    top: max(28px, 2vw);
+    left: -1px;
+    right: -1px;
+    display: flex;
+    flex-direction: column;
+    background-color: #171717;
+    overflow: hidden;
+    border-top: none;
+    visibility: hidden;
+    border-radius: 0 0 max(5px, 0.35vw) max(5px, 0.35vw);
+    padding-bottom: max(5px, 0.4vw);
+    span{
+        margin-left: max(5px, 0.4vw);
+    }
+    .single-language{
+        padding-left: max(14px, 0.9vw);
+    }
+}
+.navbar .select-language:hover .dropdown {
+    max-height:fit-content;
+    height: fit-content;
+    overflow-y: auto;
+    visibility: visible;
+    &::-webkit-scrollbar {
+      width: 5px;
+    }
+    &::-webkit-scrollbar-track {
+      box-shadow: inset 0 0 5px #a1aec4;
+      border-radius: 3px;
+    }
+    &::-webkit-scrollbar-thumb {
+      background-color: #aeb8c9;
+      border-radius: 3px;
+    }
+}
+.navbar .select-language img {
+    width: max(17.5px, 1.35vw);
+    margin:0 max(5px, 0.4vw) min(-2px, -0.15vw) 0;
+}
+
+
+
+
+body.dark-mode .navbar .select-language {
+    color: #fff;
+}

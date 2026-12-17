@@ -1,0 +1,62 @@
+.home-page .simplify-payments{
+    .shared-main-item1{ width: 35%; }
+    .row1{
+        padding: 0 15% 0 0;
+        margin-bottom: max(55px, 6%);
+    }
+    .row2{
+        padding: 0 0 0 15%;
+        margin-bottom: max(55px, 6%);
+    }
+    .img{ width: 52.5%; }
+    .img1{
+        content: url('../../../../assets/Home/img3.png');
+    }
+    .img2{
+        content: url('../../../../assets/Home/img4.png');
+    }
+}
+
+@media(max-width:1150px){
+    .home-page .simplify-payments{
+        .shared-main-item1{ width: 37.5%; }
+        .row1{
+            padding: 0 12.5% 0 0;
+        }
+        .row2{
+            padding: 0 0 0 12.5%;
+        }
+    }
+}
+@media(max-width:900px){
+    .home-page .simplify-payments{
+        .shared-main-item1{ width: 40%; }
+        .row1{
+            padding: 0 5% 0 0;
+        }
+        .row2{
+            padding: 0 0 0 5%;
+        }
+    }
+}
+
+@media(max-width:768px){
+    .home-page .simplify-payments{
+        .shared-main-item1{ 
+            width: 100%; 
+            text-align: center;
+            .line, a{ 
+                margin-inline: auto;
+            }
+        }
+        .row1, .row2{
+            padding: 0 5%;
+        }
+        .row1{ flex-direction: column-reverse;}
+        .img{ 
+            width: 350px;
+            max-width: 100%;
+            margin:30px auto 0; 
+        }
+    }
+}

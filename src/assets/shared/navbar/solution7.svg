@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="20" viewBox="0 0 32 20">
+  <g id="money-withdraw" transform="translate(0 -6)">
+    <circle id="Ellipse_85" data-name="Ellipse 85" cx="1" cy="1" r="1" transform="translate(15 18)" fill="#c9c9c9"/>
+    <path id="Path_23242" data-name="Path 23242" d="M0,6v8.4L1.6,16H5V11H27v5h3.4L32,14.4V6Z" fill="#c9c9c9"/>
+    <path id="Path_23243" data-name="Path 23243" d="M23,21a2.946,2.946,0,0,0-3,3H12a2.946,2.946,0,0,0-3-3V12H7V26H25V12H23Z" fill="#c9c9c9"/>
+    <path id="Path_23244" data-name="Path 23244" d="M20,13a2.958,2.958,0,0,0-.2-1H12.3a2.958,2.958,0,0,0-.2,1c0,1.7,1.8,3,4,3S20,14.7,20,13Z" fill="#c9c9c9"/>
+  </g>
+</svg>

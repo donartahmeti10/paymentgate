@@ -1,0 +1,35 @@
+.shared-main-item1{
+    .logo{
+        height: max(20px, 1.4vw);
+        margin-bottom: max(10px, 1vw);
+    }
+    .logo2{ display: none; }
+    .line{
+        width: 20%;
+        height: max(1.5px, 0.1vw);
+        background-color: var(--main-color);
+        margin-bottom: max(15px, 1.25vw);
+        transition: 0.3s ease-in-out;
+        -webkit-transition: 0.3s ease-in-out;
+    }
+    h1, h5{ margin-bottom: max(10px, 0.8vw); }
+    .shared-text{ margin-bottom: max(17.5px, 1.5vw); }
+    .links{
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    a{ 
+        margin: max(7.5px, 0.5vw) max(17.5px, 1.5vw) max(7.5px, 0.5vw) 0;
+    }
+    p{ color:var(--dark-text); }
+    h5{
+        color:var(--light-text);
+    }
+    &:hover .line{ width: 55%;}
+}
+
+body.dark-mode .shared-main-item1{
+    .logo1{ display: none; }
+    .logo2{ display: block; }
+}

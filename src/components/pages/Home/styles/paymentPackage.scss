@@ -1,0 +1,24 @@
+.home-page .payment-package{
+    margin: max(50px, 5%) 0;
+    padding:0 7.5%;
+    .images{ margin: max(15px, 3.5vw) 0; }
+    .img1{
+        content: url('../../../../assets/Home/img1.png');
+        width: 57.5%;
+    }
+    .img2{
+        content: url('../../../../assets/Home/img2.png');
+        width: 39.75%;
+    }
+}
+
+@media(max-width:768px){
+    .home-page .payment-package{
+        padding:0 5%;
+        .img1, .img2{
+            width: 300px;
+            max-width: 100%;
+            margin:10px auto;
+        }
+    }
+}

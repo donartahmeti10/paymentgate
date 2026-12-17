@@ -1,0 +1,47 @@
+.shared-sell-internationally{
+    margin: max(55px, 7.5%) 0;
+    padding:0 7.5%;
+    .items{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin: max(20px, 2.5vw) 0;
+    }
+    .item{
+        width: 27.5%;
+        &:hover .icon{
+            color:var(--main-color);
+            animation: hvr-icon-down 0.75s linear 1;
+            -webkit-animation: hvr-icon-down 0.75s linear 1;
+        }
+    }
+    .icon{
+        display: flex;
+        align-items: center;
+        font-size: max(22.5px, 2vw);
+        color:#C9C9C9;
+        margin-bottom: max(10px, 1vw);
+    }
+}
+
+@media(max-width:1150px){
+    .shared-sell-internationally{
+        padding:0 5%;
+    }
+}
+
+@media(max-width:900px){
+    .shared-sell-internationally{
+        .items{
+            justify-content: center;
+            margin: 10px 0;
+        }
+        .item{
+            width: 275px;
+            max-width: 95%;
+            margin:17.5px 2.5%;
+            text-align: center;
+        }
+        .icon{ justify-content: center; }
+    }
+}

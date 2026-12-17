@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Amaranth&display=swap');
+
+.navbar{
+    position: fixed;
+    top:0;
+    left:0;
+    width: 100%;
+    z-index: 2000;;
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    .mobile-nav{
+        display: none;
+    }
+}
+
+body.dark-mode .navbar{
+    background: #121019;
+    border-bottom: 1px solid #373540;
+}
+@media(max-width:1020px){
+    .navbar{
+        border:0;
+        .top-nav, .bottom-nav{ display: none !important; }
+        .mobile-nav{ display: block; }
+    }
+}
+

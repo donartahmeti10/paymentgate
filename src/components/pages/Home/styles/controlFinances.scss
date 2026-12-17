@@ -1,0 +1,63 @@
+.home-page .control-finances{
+    margin: max(55px, 7.5%) 0;
+    padding:0 7.5%;
+    h1{
+        width: 47.5%;
+    }
+    .items{
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        margin: max(30px, 2.5vw) 0;
+    }
+    .item{
+        width: 21%;
+        margin: max(15px, 1.25vw) 0;
+        &:hover .icon{
+            animation: hvr-icon-down 0.75s linear;
+            -webkit-animation: hvr-icon-down 0.75s linear;
+        }
+    }
+    .icon{
+        height: max(27.5px, 2.25vw);
+    }
+    h6{
+        font-size: max(15px, 1vw);
+        color:var(--darker-text);
+        margin: max(15px, 1.25vw) 0 max(10px, 1vw);
+        font-weight: 500;
+    }
+    .item p{
+        font-size: max(13px, 0.8vw);
+        color:var(--darker-text);
+    }
+}
+
+@media(max-width:1150px){
+    .home-page .control-finances{
+        padding:0 5%;
+        .item{
+            width: 22%;
+        }
+    }
+}
+
+@media(max-width:900px){
+    .home-page .control-finances{
+        h1{
+            width:100%;
+        }
+        .items{
+            justify-content: center;
+            margin:15px 0;
+        }
+        .item{
+            width: 300px;
+            text-align: center;
+            margin:15px 1.5%;
+            max-width: 97%;
+        }
+        .icon{ margin: 0 auto }
+        .item p{ font-size: 14px; }
+    }
+}
